@@ -1,0 +1,77 @@
+{
+ "LoL": [
+  {
+   "game": "LoL",
+   "opp": "Karmine Corp",
+   "start": "2027-01-17T18:15:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "Movistar KOI",
+   "start": "2027-01-18T18:15:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "Team Vitality",
+   "start": "2027-01-22T16:00:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "Shifters",
+   "start": "2027-01-24T15:15:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "Team Heretics",
+   "start": "2027-01-28T18:15:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "SK Gaming",
+   "start": "2027-01-30T16:00:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "G2 Esports",
+   "start": "2027-01-31T17:30:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "Natus Vincere",
+   "start": "2027-02-04T18:15:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  },
+  {
+   "game": "LoL",
+   "opp": "GIANTX",
+   "start": "2027-02-07T15:15:00Z",
+   "event": "LEC Winter",
+   "bo": "3",
+   "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+  }
+ ],
+ "VAL": []
+}
