@@ -73,5 +73,30 @@
    "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
   }
  ],
- "VAL": []
+ "VAL": [
+  {
+   "game": "VAL",
+   "opp": "100 Thieves",
+   "start": "2026-12-19T03:30:00Z",
+   "event": "SEN City Classic 2026",
+   "bo": "",
+   "url": "https://www.vlr.gg/803551/fnatic-vs-100-thieves-sen-city-classic-2026-d1"
+  },
+  {
+   "game": "VAL",
+   "opp": "LOUD",
+   "start": "2026-12-19T20:00:00Z",
+   "event": "SEN City Classic 2026",
+   "bo": "",
+   "url": "https://www.vlr.gg/803552/fnatic-vs-loud-sen-city-classic-2026-d2"
+  },
+  {
+   "game": "VAL",
+   "opp": "Sentinels",
+   "start": "2026-12-19T22:30:00Z",
+   "event": "SEN City Classic 2026",
+   "bo": "",
+   "url": "https://www.vlr.gg/803553/sentinels-vs-fnatic-sen-city-classic-2026-d2"
+  }
+ ]
 }
